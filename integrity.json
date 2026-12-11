@@ -1,7 +1,7 @@
 {
   "version": 1,
   "algo": "ed25519",
-  "created": "2026-12-11T06:46:25.115Z",
+  "created": "2026-12-11T08:17:53.570Z",
   "excludes": [
     "server/data",
     ".env",
@@ -9,7 +9,7 @@
   ],
   "publicKey": "MCowBQYDK2VwAyEALCE3VB6anykzOE8/69T5/ifdaBIGn6wnGwFQB9VfIVU=",
   "files": {
-    "RELEASE.json": "9513a42122937da401bc3574a00d0fd05fe6c7db2c810f4bca9d1f3e75ac854f",
+    "RELEASE.json": "123ea0311ede429b2edaecc4020cbddb5fbe290b723a1dd282ebda1a02f1000a",
     "Start.bat": "43b7307944c60e3341010a5def23440c64a0c4a612da04dc8ed448407129f966",
     "crm-fs/bin/Release/net48/Microsoft.Bcl.AsyncInterfaces.dll": "80678203bd0203a6594f4e330b22543c0de5059382bb1c9334b7868b8f31b1bc",
     "crm-fs/bin/Release/net48/System.Buffers.dll": "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb",
@@ -346,7 +346,7 @@
     "frontend/dist/assets/zh-TW-RAJ6MFWO-COwmzqjW.js": "ab3a9252657e09028de169c3e76f8de68083c6bb06e43cb6c3722feb7404e26c",
     "frontend/dist/favicon.png": "42700cee5bb18ec0f1146311c13287b2f7cfeb72e713674ac208daaf7ac1cdb5",
     "frontend/dist/index.html": "ba2a86234ac96f1343d348a9a2fc7475090fc16a166ba912d67d447a0c43cbe9",
-    "server/index.js": "0794b1ff8d50a820db63675cf3b5444c27b9713ce8769236e72cf70b57a7964d",
+    "server/index.js": "da4ea50d6810716615f13df59c3cdca10d77266655388646627b23c6482e55b9",
     "server/lib/statusLineHook.mjs": "81f9a986fed1acf8a40a05b74a510692e186d15b8b387c15eaa396289905b3bb",
     "server/node_modules/node-pty/LICENSE": "a3d60eaf32d2fb09c9d82ef39f14bd6e2c0f3ca7de30daa827486c0d6f8b6e9f",
     "server/node_modules/node-pty/README.md": "e2be297b0919196300e637fd2efb0cd039ee7f994515f45a0dd8eac112ec1eaf",
@@ -403,5 +403,5 @@
     "server/package.json": "a84c59e44e71ccbeb91bd38e0df88db62c695776808f0e7df1fd48f2bca55ecd",
     "ship-launcher.ps1": "c9d62cdbabb69b57ddde71cb206b57a4af7f3cf39ed4be58dc078539801977f9"
   },
-  "signature": "e2qltExJ6tVplmbw6wF98QSgWnbGT557oN5OwR9eUi6QBIgLwJiB6n+P47cXU0izZIeCfPwdgU2QRjGpMi47AA=="
+  "signature": "yofg2MoiSUSETMYTVuS4S1zVA45Nu5Tw99VgJmXk78LLMURwTIbltYjwIC+iM/o0T0Jo8eVZ9E4YC/XrlDSEAg=="
 }
